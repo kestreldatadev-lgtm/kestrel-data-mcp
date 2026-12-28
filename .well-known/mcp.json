@@ -70,7 +70,7 @@
       "name": "audit_website_seo_ai",
       "actor": null,
       "edgeEndpoint": "https://kestreldata.pages.dev/api/audit",
-      "docsUrl": "https://kestreldata.pages.dev/",
+      "docsUrl": "https://kestreldata.pages.dev/tools/ai-visibility-checker/",
       "pricing": "Free Edge API ($0.00)"
     },
     {

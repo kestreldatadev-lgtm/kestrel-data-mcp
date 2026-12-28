@@ -325,7 +325,7 @@ export const TOOLS = [
   {
     name: 'audit_website_seo_ai',
     description:
-      'Run a live Website SEO, AI-Visibility (llms.txt, Schema.org JSON-LD, GPTBot/ClaudeBot/PerplexityBot crawler policy), edge TTFB, 42+ tech stack signature, and public contact audit via Kestrel Data free public Edge API (https://kestreldata.pages.dev/api/audit). Zero API key required.',
+      'Run a live Website SEO and AI-Visibility (GEO) audit checking SSR non-JS readable HTML, /llms.txt Soft-404 guard, /.well-known/ard.json, Schema.org JSON-LD, 5 AI crawlers (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot, Google-Extended), edge TTFB, 42+ tech signatures, and public contacts via Kestrel Data free public Edge API (https://kestreldata.pages.dev/api/audit | web UI: https://kestreldata.pages.dev/tools/ai-visibility-checker/). Zero API key required.',
     annotations: {
       title: 'Website SEO & AI-Visibility Audit (Free Edge API)',
       readOnlyHint: true,

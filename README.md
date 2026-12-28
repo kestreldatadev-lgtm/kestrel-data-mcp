@@ -34,7 +34,7 @@ Give your AI agent live, structured access to **YouTube transcripts, real-time G
 | `search_remote_jobs` | [Remote Jobs API Docs](https://kestreldata.pages.dev/tools/remote-jobs-api/) | [`kestreldata_dev/remote-jobs-intelligence`](https://apify.com/kestreldata_dev/remote-jobs-intelligence) | `$0.002` / job | Live [`/api/jobs?workplace=remote`](https://kestreldata.pages.dev/api/jobs?workplace=remote) Edge feed |
 | `analyze_app_reviews` | [App Store Reviews API Docs](https://kestreldata.pages.dev/tools/app-store-reviews-api/) | [`kestreldata_dev/app-store-review-intelligence`](https://apify.com/kestreldata_dev/app-store-review-intelligence) | `$0.003` / app + `$0.0008` / review | Official Apple iTunes Lookup + public App Store RSS reviews |
 | `search_ats_jobs` | [ATS Jobs Scraper Docs](https://kestreldata.pages.dev/tools/ats-jobs-scraper/) | [`kestreldata_dev/ats-jobs-intelligence`](https://apify.com/kestreldata_dev/ats-jobs-intelligence) | `$0.002` / job | Live [`/api/jobs`](https://kestreldata.pages.dev/api/jobs) Greenhouse/Ashby/Lever Edge feed |
-| `audit_website_seo_ai` | [Live SEO & AI-Visibility Docs](https://kestreldata.pages.dev/) | Free Public Edge API | `$0.00` (no key needed) | Live [`GET /api/audit`](https://kestreldata.pages.dev/api/audit?url=https://stripe.com) (`llms.txt`, JSON-LD, AI bots, TTFB, 42+ tech) |
+| `audit_website_seo_ai` | [Live AI Visibility & SEO Checker](https://kestreldata.pages.dev/tools/ai-visibility-checker/) | Free Public Edge API | `$0.00` (no key needed) | Live [`GET /api/audit`](https://kestreldata.pages.dev/api/audit?url=https://stripe.com) (SSR HTML, `llms.txt` Soft-404, `ard.json`, 5 AI bots, JSON-LD, TTFB, 42+ tech) |
 | `get_sec_form_d_funding` | [Live SEC Form D Feed Docs](https://kestreldata.pages.dev/) | Free Public Edge API | `$0.00` (no key needed) | Live [`GET /api/funding`](https://kestreldata.pages.dev/api/funding?days=10&limit=10) (US SEC EDGAR Form D startups) |
 
 > **Want to unlock all 5 Apify Actors at full scale?** Grab a free Apify API token at [console.apify.com/account/integrations](https://console.apify.com/account/integrations) and pass it as `APIFY_TOKEN` below. Filtered-out items and missing YouTube captions cost `$0.00`.
@@ -417,7 +417,7 @@ npx kestrel-data-mcp --call get_sec_form_d_funding '{"days":7,"limit":10,"minSol
 
 ### 6. `audit_website_seo_ai`
 
-- **Docs & Free Edge API:** [https://kestreldata.pages.dev/](https://kestreldata.pages.dev/) (`GET /api/audit`, `$0.00`, no key required)
+- **Interactive Web Tool & Free Edge API:** [https://kestreldata.pages.dev/tools/ai-visibility-checker/](https://kestreldata.pages.dev/tools/ai-visibility-checker/) (`GET /api/audit`, `$0.00`, no key required)
 - **Input:** `url: string` (required, `http://` or `https://`)
 
 ```json
