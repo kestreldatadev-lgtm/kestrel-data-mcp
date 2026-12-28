@@ -3,8 +3,8 @@
  * Commercial Workflow Example 1: YouTube RAG Transcript Pipeline
  *
  * Pulls structured YouTube transcripts, chapter boundaries, and keyword deep links
- * from Kestrel Data's YouTube Transcript Intelligence Actor:
- *   - Apify Store ($0.002/transcript): https://apify.com/kestreldata_dev/youtube-transcript-intelligence
+ * from Kestrel Data's YouTube Transcript Scraper Actor:
+ *   - Apify Store ($0.0005/transcript, $0.50/1K): https://apify.com/kestreldata_dev/youtube-transcript-intelligence
  *   - Developer Docs:                  https://kestreldata.pages.dev/tools/youtube-transcript-api/
  *
  * Mode behavior:
@@ -32,7 +32,7 @@ Usage:
   node examples/youtube-rag-pipeline.js [videoUrlOrId ...] [--keyword <term>] [--chunk-words <n>]
 
 Environment:
-  APIFY_TOKEN    Optional. Set to run ${ACTOR_SLUG} ($0.002/transcript) at full scale.
+  APIFY_TOKEN    Optional. Set to run ${ACTOR_SLUG} ($0.0005/transcript, $0.50/1K) at full scale.
 
 Links:
   Apify Actor:   ${ACTOR_URL}
@@ -112,7 +112,7 @@ async function main() {
     actor: ACTOR_SLUG,
     apifyStoreUrl: ACTOR_URL,
     docsUrl: DOCS_URL,
-    pricing: '$0.002/transcript',
+    pricing: '$0.0005/transcript ($0.50/1K)',
     executionMode: response.mode,
     videosProcessed: documents.length,
     documents,

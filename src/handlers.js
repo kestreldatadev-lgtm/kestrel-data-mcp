@@ -152,7 +152,7 @@ async function handleYoutubeTranscript(args, ctx) {
     source: 'youtube_oembed',
     count: results.length,
     items: results,
-    upgradeHint: `Set APIFY_TOKEN to extract full transcripts, chapters, SRT, and keyword search ($0.002/video) via ${actorUrl}`,
+    upgradeHint: `Set APIFY_TOKEN to extract full transcripts, chapters, SRT, and keyword search ($0.0005/transcript, $0.50/1K, $0.00 on disabled captions) via ${actorUrl}`,
   };
 }
 
@@ -252,7 +252,7 @@ async function handleGoogleNews(args, ctx) {
     source: 'google_news_rss_direct',
     count: items.length,
     items,
-    upgradeHint: `Set APIFY_TOKEN for multi-query/multi-topic parallel dedup and up to 500 articles/run ($1.20-$2.00/1K) via ${actorUrl}`,
+    upgradeHint: `Set APIFY_TOKEN for multi-query/multi-topic parallel dedup and up to 500 articles/run ($0.0009/article, $0.90/1K) via ${actorUrl}`,
   };
 }
 
@@ -303,7 +303,7 @@ async function handleRemoteJobs(args, ctx) {
     endpoint: edgeUrl,
     count: Array.isArray(data.jobs) ? data.jobs.length : 0,
     data,
-    upgradeHint: `Set APIFY_TOKEN to aggregate all 6 remote job boards (RemoteOK, Remotive, Himalayas, Jobicy, Arbeitnow, WeWorkRemotely) with cross-board dedup ($0.002/job) via ${actorUrl}`,
+    upgradeHint: `Set APIFY_TOKEN to aggregate all 6 remote job boards (RemoteOK, Remotive, Himalayas, Jobicy, Arbeitnow, WeWorkRemotely) with cross-board dedup ($0.0008/job, $0.80/1K) via ${actorUrl}`,
   };
 }
 
@@ -404,7 +404,7 @@ async function handleAppReviews(args, ctx) {
       : null,
     reviewCount: reviews.length,
     reviews,
-    upgradeHint: `Set APIFY_TOKEN for combined iOS + Google Play reviews, 10 pain-point themes, urgency scores, and version regression SUMMARY ($0.003/app + $0.0008/review) via ${actorUrl}`,
+    upgradeHint: `Set APIFY_TOKEN for combined iOS + Google Play reviews, 10 pain-point themes, urgency scores, and version regression SUMMARY ($0.001/app + $0.00025/review, $0.25/1K) via ${actorUrl}`,
   };
 }
 
@@ -465,7 +465,7 @@ async function handleAtsJobs(args, ctx) {
     endpoint: edgeUrl,
     count: Array.isArray(data.jobs) ? data.jobs.length : 0,
     data,
-    upgradeHint: `Set APIFY_TOKEN to target custom Greenhouse, Lever, Ashby, SmartRecruiters, and Workable boards ($0.002/job) via ${actorUrl}`,
+    upgradeHint: `Set APIFY_TOKEN to target custom Greenhouse, Lever, Ashby, SmartRecruiters, and Workable boards ($0.0008/job, $0.80/1K) via ${actorUrl}`,
   };
 }
 

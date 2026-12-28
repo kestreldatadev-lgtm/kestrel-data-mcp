@@ -5,9 +5,9 @@
  * Combines 4 Kestrel Data intelligence feeds into one outbound B2B buying-signal
  * and recruiting radar:
  *   1. US SEC EDGAR Form D newly-funded startups (free Edge API)
- *   2. ATS Jobs Intelligence (kestreldata_dev/ats-jobs-intelligence, $0.002/job)
- *   3. Remote Jobs 6-Board Intelligence (kestreldata_dev/remote-jobs-intelligence, $0.002/job)
- *   4. Google News Market Signals (kestreldata_dev/google-news-intelligence, $1.20-$2.00/1K news)
+ *   2. Greenhouse, Lever & Ashby Jobs Scraper (kestreldata_dev/ats-jobs-intelligence, $0.0008/job, $0.80/1K)
+ *   3. Remote Jobs Scraper (kestreldata_dev/remote-jobs-intelligence, $0.0008/job, $0.80/1K)
+ *   4. Google News Scraper (kestreldata_dev/google-news-intelligence, $0.0009/article, $0.90/1K)
  *
  * Apify Store: https://apify.com/kestreldata_dev
  * Edge Docs:   https://kestreldata.pages.dev
@@ -34,9 +34,9 @@ Usage:
 
 Environment:
   APIFY_TOKEN    Optional. Set to unlock full-scale Apify Pay-Per-Event Actors:
-                 - kestreldata_dev/ats-jobs-intelligence ($0.002/job)
-                 - kestreldata_dev/remote-jobs-intelligence ($0.002/job)
-                 - kestreldata_dev/google-news-intelligence ($1.20-$2.00/1K news)
+                 - kestreldata_dev/ats-jobs-intelligence ($0.0008/job, $0.80/1K)
+                 - kestreldata_dev/remote-jobs-intelligence ($0.0008/job, $0.80/1K)
+                 - kestreldata_dev/google-news-intelligence ($0.0009/article, $0.90/1K)
                  Runs cleanly without a token using Kestrel Data's free Edge APIs and RSS fallback.
 
 Links:

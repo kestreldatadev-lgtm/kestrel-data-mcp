@@ -11,9 +11,9 @@ export const TOOLS = [
   {
     name: 'get_youtube_transcript',
     description:
-      'Extract clean YouTube transcripts, timestamped segments, chapters, SRT subtitles, keyword deep links, and video metadata via Kestrel Data YouTube Transcript Intelligence (kestreldata_dev/youtube-transcript-intelligence, $0.002/video with APIFY_TOKEN, or zero-config public fallback).',
+      'Extract clean YouTube transcripts, timestamped segments, chapters, SRT subtitles, keyword deep links, and video metadata via Kestrel Data YouTube Transcript Scraper (kestreldata_dev/youtube-transcript-intelligence, $0.0005/transcript, $0.50/1K videos, $0.00 on disabled captions with APIFY_TOKEN, or zero-config public fallback).',
     annotations: {
-      title: 'YouTube Transcript & Caption Intelligence',
+      title: 'YouTube Transcript Scraper · Captions, Chapters & SRT',
       readOnlyHint: true,
       destructiveHint: false,
       idempotentHint: true,
@@ -60,9 +60,9 @@ export const TOOLS = [
   {
     name: 'search_google_news',
     description:
-      'Fetch real-time Google News articles from official RSS search queries and headline topics (WORLD, NATION, BUSINESS, TECHNOLOGY, ENTERTAINMENT, SPORTS, SCIENCE, HEALTH) with clean headlines, publisher domains, deduplication, and market signal tags via kestreldata_dev/google-news-intelligence ($1.20-$2.00/1K articles with APIFY_TOKEN, or zero-config RSS fallback).',
+      'Fetch real-time Google News articles from official RSS search queries and headline topics (WORLD, NATION, BUSINESS, TECHNOLOGY, ENTERTAINMENT, SPORTS, SCIENCE, HEALTH) with clean headlines, publisher domains, deduplication, and market signal tags via kestreldata_dev/google-news-intelligence ($0.0009/article, $0.90/1K articles with APIFY_TOKEN, or zero-config RSS fallback).',
     annotations: {
-      title: 'Google News RSS & Market Signal Intelligence',
+      title: 'Google News Scraper · Live Headlines & Market Signals',
       readOnlyHint: true,
       destructiveHint: false,
       idempotentHint: false,
@@ -116,9 +116,9 @@ export const TOOLS = [
   {
     name: 'search_remote_jobs',
     description:
-      'Aggregate live deduplicated remote jobs across 6 public boards (RemoteOK, Remotive, Himalayas, Jobicy, Arbeitnow, WeWorkRemotely) with normalized USD annual salaries, region buckets, seniority, and tech stack tags via kestreldata_dev/remote-jobs-intelligence ($0.002/job with APIFY_TOKEN) or zero-config fallback to Kestrel Data free Edge API (/api/jobs).',
+      'Aggregate live deduplicated remote jobs across 6 public boards (RemoteOK, Remotive, Himalayas, Jobicy, Arbeitnow, WeWorkRemotely) with normalized USD annual salaries, region buckets, seniority, and tech stack tags via kestreldata_dev/remote-jobs-intelligence ($0.0008/job, $0.80/1K jobs with APIFY_TOKEN) or zero-config fallback to Kestrel Data free Edge API (/api/jobs).',
     annotations: {
-      title: 'Remote Jobs 6-Board Intelligence',
+      title: 'Remote Jobs Scraper · 6 Boards + USD Salary Data',
       readOnlyHint: true,
       destructiveHint: false,
       idempotentHint: false,
@@ -187,9 +187,9 @@ export const TOOLS = [
   {
     name: 'analyze_app_reviews',
     description:
-      'Extract unified Apple App Store and Google Play app metadata and customer reviews enriched with zero-LLM pain-point themes, sentiment polarity, urgency scores, and version regression signals via kestreldata_dev/app-store-review-intelligence ($0.003/app + $0.0008/review with APIFY_TOKEN, or zero-config Apple iTunes/RSS fallback).',
+      'Extract unified Apple App Store and Google Play app metadata and customer reviews enriched with zero-LLM pain-point themes, sentiment polarity, urgency scores, and version regression signals via kestreldata_dev/app-store-review-intelligence ($0.001/app + $0.00025/review, $0.25/1K reviews with APIFY_TOKEN, or zero-config Apple iTunes/RSS fallback).',
     annotations: {
-      title: 'App Store & Google Play Review Intelligence',
+      title: 'App Store & Google Play Reviews Scraper · Pain Analytics',
       readOnlyHint: true,
       destructiveHint: false,
       idempotentHint: false,
@@ -256,9 +256,9 @@ export const TOOLS = [
   {
     name: 'search_ats_jobs',
     description:
-      'Pull structured job postings with normalized annual USD salary bands, workplace type, and seniority directly from official public Greenhouse, Lever, Ashby, SmartRecruiters, and Workable JSON APIs via kestreldata_dev/ats-jobs-intelligence ($0.002/job with APIFY_TOKEN) or zero-config fallback to Kestrel Data free Edge API (/api/jobs).',
+      'Pull structured job postings with normalized annual USD salary bands, workplace type, and seniority directly from official public Greenhouse, Lever, Ashby, SmartRecruiters, and Workable JSON APIs via kestreldata_dev/ats-jobs-intelligence ($0.0008/job, $0.80/1K jobs with APIFY_TOKEN) or zero-config fallback to Kestrel Data free Edge API (/api/jobs).',
     annotations: {
-      title: 'Unified ATS Jobs Intelligence',
+      title: 'Greenhouse, Lever & Ashby Jobs Scraper · ATS Salaries',
       readOnlyHint: true,
       destructiveHint: false,
       idempotentHint: false,

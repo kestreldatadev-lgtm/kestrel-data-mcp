@@ -15,7 +15,7 @@
     "command": "npx",
     "args": [
       "-y",
-      "kestrel-data-mcp"
+      "github:kestreldatadev-lgtm/kestrel-data-mcp"
     ],
     "env": {
       "APIFY_TOKEN": {
@@ -33,38 +33,43 @@
   "tools": [
     {
       "name": "get_youtube_transcript",
+      "title": "YouTube Transcript Scraper · Captions, Chapters & SRT",
       "actor": "kestreldata_dev/youtube-transcript-intelligence",
       "apifyUrl": "https://apify.com/kestreldata_dev/youtube-transcript-intelligence",
       "docsUrl": "https://kestreldata.pages.dev/tools/youtube-transcript-api/",
-      "pricing": "$0.002/transcript"
+      "pricing": "$0.0005/transcript ($0.50/1K videos, $0.00 on disabled captions)"
     },
     {
       "name": "search_google_news",
+      "title": "Google News Scraper · Live Headlines & Market Signals",
       "actor": "kestreldata_dev/google-news-intelligence",
       "apifyUrl": "https://apify.com/kestreldata_dev/google-news-intelligence",
       "docsUrl": "https://kestreldata.pages.dev/tools/google-news-scraper/",
-      "pricing": "$1.20-$2.00/1K news"
+      "pricing": "$0.0009/article ($0.90/1K articles)"
     },
     {
       "name": "search_remote_jobs",
+      "title": "Remote Jobs Scraper · 6 Boards + USD Salary Data",
       "actor": "kestreldata_dev/remote-jobs-intelligence",
       "apifyUrl": "https://apify.com/kestreldata_dev/remote-jobs-intelligence",
       "docsUrl": "https://kestreldata.pages.dev/tools/remote-jobs-api/",
-      "pricing": "$0.002/job"
+      "pricing": "$0.0008/job ($0.80/1K jobs)"
     },
     {
       "name": "analyze_app_reviews",
+      "title": "App Store & Google Play Reviews Scraper · Pain Analytics",
       "actor": "kestreldata_dev/app-store-review-intelligence",
       "apifyUrl": "https://apify.com/kestreldata_dev/app-store-review-intelligence",
       "docsUrl": "https://kestreldata.pages.dev/tools/app-store-reviews-api/",
-      "pricing": "$0.003/app + $0.0008/review"
+      "pricing": "$0.001/app + $0.00025/review ($0.25/1K reviews)"
     },
     {
       "name": "search_ats_jobs",
+      "title": "Greenhouse, Lever & Ashby Jobs Scraper · ATS Salaries",
       "actor": "kestreldata_dev/ats-jobs-intelligence",
       "apifyUrl": "https://apify.com/kestreldata_dev/ats-jobs-intelligence",
       "docsUrl": "https://kestreldata.pages.dev/tools/ats-jobs-scraper/",
-      "pricing": "$0.002/job"
+      "pricing": "$0.0008/job ($0.80/1K jobs)"
     },
     {
       "name": "audit_website_seo_ai",

@@ -6,8 +6,8 @@
  * deterministic pain-point themes (crash_stability, pricing_subscription, login_account,
  * sync_data_loss), and highlights version regressions for product and growth teams.
  *
- * Powered by Kestrel Data's App Store & Google Play Review Intelligence Actor:
- *   - Apify Store ($0.003/app + $0.0008/review): https://apify.com/kestreldata_dev/app-store-review-intelligence
+ * Powered by Kestrel Data's App Store & Google Play Reviews Scraper Actor:
+ *   - Apify Store ($0.001/app + $0.00025/review, $0.25/1K): https://apify.com/kestreldata_dev/app-store-review-intelligence
  *   - Developer Docs:                            https://kestreldata.pages.dev/tools/app-store-reviews-api/
  *
  * Usage:
@@ -29,7 +29,7 @@ Usage:
   node examples/competitor-app-pain-radar.js [--ios <idOrUrl>] [--android <pkgId>] [--max-rating <1-5>] [--limit <n>]
 
 Environment:
-  APIFY_TOKEN    Optional. Set to run ${ACTOR_SLUG} ($0.003/app + $0.0008/review) across iOS + Google Play.
+  APIFY_TOKEN    Optional. Set to run ${ACTOR_SLUG} ($0.001/app + $0.00025/review, $0.25/1K) across iOS + Google Play.
 
 Links:
   Apify Actor:   ${ACTOR_URL}
@@ -146,7 +146,7 @@ async function main() {
     actor: ACTOR_SLUG,
     apifyStoreUrl: ACTOR_URL,
     docsUrl: DOCS_URL,
-    pricing: '$0.003/app + $0.0008/review',
+    pricing: '$0.001/app + $0.00025/review ($0.25/1K)',
     executionMode: response.mode,
     appProfiles,
     painPointReport: buildPainPointReport(reviews),
