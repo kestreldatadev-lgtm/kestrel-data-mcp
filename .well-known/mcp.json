@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.0",
+  "name": "kestrel-data-mcp",
+  "registryName": "io.github.kestreldatadev-lgtm/kestrel-data-mcp",
+  "version": "1.1.0",
+  "provider": {
+    "name": "Kestrel Data",
+    "homepage": "https://kestreldata.pages.dev",
+    "apifyStore": "https://apify.com/kestreldata_dev",
+    "repository": "https://github.com/kestreldatadev-lgtm/kestrel-data-mcp",
+    "contact": "kestreldata.dev@gmail.com"
+  },
+  "transport": {
+    "type": "stdio",
+    "command": "npx",
+    "args": [
+      "-y",
+      "kestrel-data-mcp"
+    ],
+    "env": {
+      "APIFY_TOKEN": {
+        "required": false,
+        "secret": true,
+        "description": "Optional Apify API token for full-scale Pay-Per-Event Actors at https://apify.com/kestreldata_dev."
+      },
+      "KESTREL_EDGE_API_BASE": {
+        "required": false,
+        "secret": false,
+        "default": "https://kestreldata.pages.dev"
+      }
+    }
+  },
+  "tools": [
+    {
+      "name": "get_youtube_transcript",
+      "actor": "kestreldata_dev/youtube-transcript-intelligence",
+      "apifyUrl": "https://apify.com/kestreldata_dev/youtube-transcript-intelligence",
+      "docsUrl": "https://kestreldata.pages.dev/tools/youtube-transcript-api/",
+      "pricing": "$0.002/transcript"
+    },
+    {
+      "name": "search_google_news",
+      "actor": "kestreldata_dev/google-news-intelligence",
+      "apifyUrl": "https://apify.com/kestreldata_dev/google-news-intelligence",
+      "docsUrl": "https://kestreldata.pages.dev/tools/google-news-scraper/",
+      "pricing": "$1.20-$2.00/1K news"
+    },
+    {
+      "name": "search_remote_jobs",
+      "actor": "kestreldata_dev/remote-jobs-intelligence",
+      "apifyUrl": "https://apify.com/kestreldata_dev/remote-jobs-intelligence",
+      "docsUrl": "https://kestreldata.pages.dev/tools/remote-jobs-api/",
+      "pricing": "$0.002/job"
+    },
+    {
+      "name": "analyze_app_reviews",
+      "actor": "kestreldata_dev/app-store-review-intelligence",
+      "apifyUrl": "https://apify.com/kestreldata_dev/app-store-review-intelligence",
+      "docsUrl": "https://kestreldata.pages.dev/tools/app-store-reviews-api/",
+      "pricing": "$0.003/app + $0.0008/review"
+    },
+    {
+      "name": "search_ats_jobs",
+      "actor": "kestreldata_dev/ats-jobs-intelligence",
+      "apifyUrl": "https://apify.com/kestreldata_dev/ats-jobs-intelligence",
+      "docsUrl": "https://kestreldata.pages.dev/tools/ats-jobs-scraper/",
+      "pricing": "$0.002/job"
+    },
+    {
+      "name": "audit_website_seo_ai",
+      "actor": null,
+      "edgeEndpoint": "https://kestreldata.pages.dev/api/audit",
+      "docsUrl": "https://kestreldata.pages.dev/",
+      "pricing": "Free Edge API ($0.00)"
+    },
+    {
+      "name": "get_sec_form_d_funding",
+      "actor": null,
+      "edgeEndpoint": "https://kestreldata.pages.dev/api/funding",
+      "docsUrl": "https://kestreldata.pages.dev/",
+      "pricing": "Free Edge API ($0.00)"
+    }
+  ]
+}

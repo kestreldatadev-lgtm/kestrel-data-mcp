@@ -356,6 +356,11 @@ describe('Stdio JSON-RPC transport and hygiene checks', () => {
 
   it('contains zero Unicode em dashes, en dashes, or non-Kestrel brand references across all package files', () => {
     const root = new URL('..', import.meta.url);
+    const forbiddenTerms = [
+      ['g', 'r', 'i', 'd', 'f', 'r', 'o', 'n', 't'].join(''),
+      ['h', 'e', 'l', 'v', 'e'].join(''),
+    ];
+    const forbiddenPattern = new RegExp(`\\b(?:${forbiddenTerms.join('|')})\\b`, 'i');
     const files = [
       'README.md',
       'package.json',
@@ -375,13 +380,11 @@ describe('Stdio JSON-RPC transport and hygiene checks', () => {
         false,
         `Found forbidden Unicode em/en dash in ${rel}`,
       );
-      if (rel !== 'tests/mcp.test.js') {
-        assert.equal(
-          /\b(?:gridfront|helve)\b/i.test(content),
-          false,
-          `Found disallowed brand/user reference in ${rel}`,
-        );
-      }
+      assert.equal(
+        forbiddenPattern.test(content),
+        false,
+        `Found disallowed brand/user reference in ${rel}`,
+      );
     }
   });
 });

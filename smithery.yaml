@@ -1,0 +1,41 @@
+# Smithery.ai 1-click deployment manifest for Kestrel Data MCP
+# Docs: https://smithery.ai/docs/config#smitheryyaml
+# Kestrel Data Apify Store: https://apify.com/kestreldata_dev
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required: []
+    properties:
+      apifyToken:
+        type: string
+        title: Apify API Token (Optional)
+        description: >-
+          Optional Apify API token (https://console.apify.com/account/integrations)
+          to run Kestrel Data's 5 live Pay-Per-Event Actors at full scale
+          (Residential-Proxy YouTube transcripts, 6-board remote jobs, iOS + Google Play
+          review pain-point analysis, 5-provider ATS jobs, and 500-article Google News).
+          Leave blank to use zero-config free Kestrel Edge APIs and public RSS/JSON feeds.
+      edgeApiBase:
+        type: string
+        title: Kestrel Edge API Base URL (Optional)
+        description: Optional override for Kestrel Data's free public Edge API base URL.
+        default: "https://kestreldata.pages.dev"
+  commandFunction: |-
+    (config) => {
+      const env = {};
+      if (config && config.apifyToken) {
+        env.APIFY_TOKEN = String(config.apifyToken);
+      }
+      if (config && config.edgeApiBase) {
+        env.KESTREL_EDGE_API_BASE = String(config.edgeApiBase);
+      }
+      return {
+        command: 'node',
+        args: ['bin/kestrel-data-mcp.js'],
+        env
+      };
+    }
+  exampleConfig:
+    apifyToken: ""
+    edgeApiBase: "https://kestreldata.pages.dev"

@@ -8,7 +8,7 @@
 import { KESTREL_ACTORS, runApifyActorSync } from './apify.js';
 import { APIFY_STORE_BASE, EDGE_API_BASE, validateToolArgs } from './tools.js';
 
-const USER_AGENT = 'kestrel-data-mcp/1.0.0 (+https://kestreldata.pages.dev)';
+const USER_AGENT = 'kestrel-data-mcp/1.1.0 (+https://kestreldata.pages.dev)';
 
 function decodeBasicEntities(str) {
   return String(str ?? '')

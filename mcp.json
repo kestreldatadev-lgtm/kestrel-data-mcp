@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "kestrel-data": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "kestrel-data-mcp"
+      ],
+      "env": {
+        "APIFY_TOKEN": ""
+      }
+    }
+  }
+}

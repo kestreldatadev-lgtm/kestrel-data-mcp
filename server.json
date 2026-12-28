@@ -1,0 +1,41 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.kestreldatadev-lgtm/kestrel-data-mcp",
+  "title": "Kestrel Data MCP",
+  "description": "Zero-dep MCP server for YouTube transcripts, Google News, remote/ATS jobs, app reviews, SEO & SEC.",
+  "version": "1.1.0",
+  "websiteUrl": "https://kestreldata.pages.dev",
+  "repository": {
+    "url": "https://github.com/kestreldatadev-lgtm/kestrel-data-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "kestrel-data-mcp",
+      "version": "1.1.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "APIFY_TOKEN",
+          "description": "Optional Apify API token (https://console.apify.com/account/integrations) to run Kestrel Data's 5 Pay-Per-Event Actors at full scale on https://apify.com/kestreldata_dev. Leave blank for zero-config free Edge API and public RSS/JSON fallback.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "KESTREL_EDGE_API_BASE",
+          "description": "Optional override for Kestrel Data's free public Edge API base URL.",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "string",
+          "default": "https://kestreldata.pages.dev"
+        }
+      ]
+    }
+  ]
+}

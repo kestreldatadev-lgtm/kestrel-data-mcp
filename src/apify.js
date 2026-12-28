@@ -40,7 +40,7 @@ export async function runApifyActorSync(
       Authorization: `Bearer ${token.trim()}`,
       'Content-Type': 'application/json',
       Accept: 'application/json',
-      'User-Agent': 'kestrel-data-mcp/1.0.0 (+https://kestreldata.pages.dev)',
+      'User-Agent': 'kestrel-data-mcp/1.1.0 (+https://kestreldata.pages.dev)',
     },
     body: JSON.stringify(input ?? {}),
     signal: AbortSignal.timeout((timeoutSecs + 15) * 1000),
