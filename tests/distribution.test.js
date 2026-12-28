@@ -103,7 +103,7 @@ describe('MCP discovery manifests (server.json, smithery.yaml, glama.json, mcp.j
 
     const mcpExample = readJson('mcp.json');
     assert.equal(mcpExample.mcpServers['kestrel-data'].command, 'npx');
-    assert.deepEqual(mcpExample.mcpServers['kestrel-data'].args, ['-y', 'kestrel-data-mcp']);
+    assert.deepEqual(mcpExample.mcpServers['kestrel-data'].args, ['-y', 'github:kestreldatadev-lgtm/kestrel-data-mcp']);
 
     const wellKnown = readJson('.well-known/mcp.json');
     assert.equal(wellKnown.name, 'kestrel-data-mcp');

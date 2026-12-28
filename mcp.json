@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "kestrel-data-mcp"
+        "github:kestreldatadev-lgtm/kestrel-data-mcp"
       ],
       "env": {
         "APIFY_TOKEN": ""
