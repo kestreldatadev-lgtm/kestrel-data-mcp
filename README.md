@@ -45,6 +45,7 @@ Give your AI agent live, structured access to **YouTube transcripts, real-time G
 
 Every architectural claim behind `kestrel-data-mcp` is published with reproducible cost math and live crawl datasets:
 
+- **[5 Open-Source AI & MCP Repos That Hit 114K Stars in 28 Days ($1,800+/yr SaaS Savings)](https://kestreldata.pages.dev/research/open-source-ai-mcp-breakout-2027/):** Live Dec 30 GitHub API benchmark (`freefall`, `sculta`, `opensky`, `alma`, `blood-browser`) with exact Railway + ElevenLabs + MCP self-hosting math.
 - **[YouTube Transcript RAG Pipelines in 2026 ($0.50/1K vs. $90 Whisper API)](https://kestreldata.pages.dev/research/youtube-transcript-rag-benchmark/):** Exact 1,000-video (250 audio hours) extraction and token cost comparison plus copy-paste Python/MCP ingestion (`examples/youtube-rag-pipeline.js`).
 - **[MCP + Pay-Per-Event Scrapers vs. Raw Long-Context Prompts ($300 vs. $7.20/1K)](https://kestreldata.pages.dev/research/mcp-vs-custom-scrapers-cost-math/):** Why stuffing raw web HTML into a 100K-token window burns 97.6% more spend than structured MCP tools.
 - **[AI Search Visibility Across 110 US Business Websites](https://kestreldata.pages.dev/research/smb-ai-visibility-benchmark/):** Live crawl findings (`65.7%` missing `/llms.txt`, `52.0%` zero analytics, `32.4%` no JSON-LD) measured with our free `audit_website_seo_ai` tool.
