@@ -4,6 +4,7 @@
 [![Node.js >= 18](https://img.shields.io/badge/Node-%3E%3D18-339933.svg)](https://nodejs.org)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-0ea5e9.svg)](./package.json)
 [![MCP Compatible](https://img.shields.io/badge/MCP-Compatible-6366f1.svg)](./server.json)
+[![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Kestrel%20Data&connectorUrl=https%3A%2F%2Fkestreldata.pages.dev%2Fapi%2Fmcp)
 [![Glama MCP Server](https://glama.ai/mcp/servers/kestreldatadev-lgtm/kestrel-data-mcp/badges/score.svg)](https://glama.ai/mcp/servers/kestreldatadev-lgtm/kestrel-data-mcp)
 [![Apify Store: 5 Live Actors](https://img.shields.io/badge/Apify_Store-5_Live_Actors-ff9012.svg)](https://apify.com/kestreldata_dev)
 [![Live Docs & Edge APIs](https://img.shields.io/badge/Docs-kestreldata.pages.dev-111827.svg)](https://kestreldata.pages.dev)
@@ -20,8 +21,7 @@ Give your AI agent live, structured access to **YouTube transcripts, real-time G
 - **Registry & Directory Ready**: Ships with official [`server.json`](./server.json) (MCP Registry), [`smithery.yaml`](./smithery.yaml) (Smithery 1-click), [`glama.json`](./glama.json) + non-root [`Dockerfile`](./Dockerfile) (Glama Inspection), [`SECURITY.md`](./SECURITY.md), [`mcp.json`](./mcp.json), and [`.well-known/mcp.json`](./.well-known/mcp.json).
 
 **Quick Links:**
-- **Public Remote MCP Endpoint (Zero Auth):** `https://kestreldata.pages.dev/api/mcp` ([Remote Setup Guide](https://kestreldata.pages.dev/tools/mcp-server/))
-- **Public Remote MCP Endpoint (Zero Install, Zero Auth, Streamable HTTP):** `https://kestreldata.pages.dev/api/mcp`
+- **Public Remote MCP Endpoint (Zero Install, Zero Auth, Streamable HTTP):** `https://kestreldata.pages.dev/api/mcp` ([1-Click Add to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Kestrel%20Data&connectorUrl=https%3A%2F%2Fkestreldata.pages.dev%2Fapi%2Fmcp) · [Setup & Live Tester](https://kestreldata.pages.dev/tools/mcp-server/))
 - **Glama MCP Listing & Inspector:** [https://glama.ai/mcp/servers/kestreldatadev-lgtm/kestrel-data-mcp](https://glama.ai/mcp/servers/kestreldatadev-lgtm/kestrel-data-mcp) (browse tools, inspect quality score, and test online via Glama MCP Inspector)
 - **Apify Store (5 Live Pay-Per-Event Actors):** [https://apify.com/kestreldata_dev](https://apify.com/kestreldata_dev)
 - **Developer Docs & Free Edge APIs:** [https://kestreldata.pages.dev](https://kestreldata.pages.dev)
