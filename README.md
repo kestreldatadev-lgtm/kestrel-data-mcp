@@ -41,6 +41,20 @@ Give your AI agent live, structured access to **YouTube transcripts, real-time G
 
 ---
 
+## Empirical Engineering Benchmarks & Production Stack
+
+Every architectural claim behind `kestrel-data-mcp` is published with reproducible cost math and live crawl datasets:
+
+- **[YouTube Transcript RAG Pipelines in 2026 ($0.50/1K vs. $90 Whisper API)](https://kestreldata.pages.dev/research/youtube-transcript-rag-benchmark/):** Exact 1,000-video (250 audio hours) extraction and token cost comparison plus copy-paste Python/MCP ingestion (`examples/youtube-rag-pipeline.js`).
+- **[MCP + Pay-Per-Event Scrapers vs. Raw Long-Context Prompts ($300 vs. $7.20/1K)](https://kestreldata.pages.dev/research/mcp-vs-custom-scrapers-cost-math/):** Why stuffing raw web HTML into a 100K-token window burns 97.6% more spend than structured MCP tools.
+- **[AI Search Visibility Across 110 US Business Websites](https://kestreldata.pages.dev/research/smb-ai-visibility-benchmark/):** Live crawl findings (`65.7%` missing `/llms.txt`, `52.0%` zero analytics, `32.4%` no JSON-LD) measured with our free `audit_website_seo_ai` tool.
+- **Recommended Cloud & Voice Stack for Deployed Agents:**
+  - [Deploy MCP & AI Workers on Railway ($20 Free Credit)](https://kestreldata.pages.dev/api/go?slug=partner-railway&src=github&v=mcp-readme) (skip VPS/Nginx setup, Git-push auto-HTTPS)
+  - [Build Sub-350ms AI Voice Agents on ElevenLabs (Free API Tier)](https://kestreldata.pages.dev/api/go?slug=partner-elevenlabs&src=github&v=mcp-readme)
+  - *(Disclosure: Partner links such as Railway and ElevenLabs support Kestrel Data at no extra cost to you.)*
+
+---
+
 ## 1-Click Setup for Every MCP Client
 
 All configs below work immediately with **no API key** (zero-config free mode) or at full Pay-Per-Event scale when `APIFY_TOKEN` is supplied.
