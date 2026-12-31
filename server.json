@@ -3,7 +3,7 @@
   "name": "io.github.kestreldatadev-lgtm/kestrel-data-mcp",
   "title": "Kestrel Data MCP",
   "description": "Zero-dep MCP server for YouTube transcripts, Google News, remote/ATS jobs, app reviews, SEO & SEC.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "websiteUrl": "https://kestreldata.pages.dev",
   "repository": {
     "url": "https://github.com/kestreldatadev-lgtm/kestrel-data-mcp",
@@ -14,7 +14,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "kestrel-data-mcp",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
@@ -36,6 +36,12 @@
           "default": "https://kestreldata.pages.dev"
         }
       ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kestreldata.pages.dev/api/mcp"
     }
   ]
 }

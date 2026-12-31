@@ -12,13 +12,16 @@ Zero-dependency Model Context Protocol (MCP) server and CLI built by **[Kestrel 
 
 Give your AI agent live, structured access to **YouTube transcripts, real-time Google News market signals, 6-board remote tech jobs, iOS & Android App Store review pain points, 5-provider ATS career boards, Website SEO/AI-Visibility audits, and US SEC EDGAR Form D startup funding**.
 
-- **Zero Runtime Dependencies**: Pure Node.js ESM (`>=18`). Sub-100ms cold start via `npx`.
+- **Zero-Install Remote MCP (Streamable HTTP)**: Connect directly to `https://kestreldata.pages.dev/api/mcp` with zero API keys required (`2025-03-26` / `2024-11-05` JSON-RPC 2.0) in Claude Connectors, Cursor, Windsurf, or VS Code.
+- **Zero Runtime Dependencies**: Pure Node.js ESM (`>=18`). Sub-100ms cold start via `npx` or non-root Alpine `Dockerfile`.
 - **Dual-Mode Execution**:
   - **Zero-Config Free Mode (no API key required)**: Calls Kestrel Data's free public Edge APIs (`https://kestreldata.pages.dev/api/...`) and official public RSS/JSON endpoints immediately out of the box.
   - **Full-Scale Apify Pay-Per-Event Mode (`APIFY_TOKEN` set)**: Routes directly to Kestrel Data's 5 live Pay-Per-Event Actors on the **[Apify Store](https://apify.com/kestreldata_dev)** for Residential-Proxy YouTube captions, 6-board remote job deduplication, Google Play + App Store review pain-point summaries, 500-article Google News runs, and 50,000-job custom ATS extractions.
-- **Registry & Directory Ready**: Ships with official [`server.json`](./server.json) (MCP Registry), [`smithery.yaml`](./smithery.yaml) (Smithery 1-click), [`glama.json`](./glama.json) (Glama), [`mcp.json`](./mcp.json), and [`.well-known/mcp.json`](./.well-known/mcp.json).
+- **Registry & Directory Ready**: Ships with official [`server.json`](./server.json) (MCP Registry), [`smithery.yaml`](./smithery.yaml) (Smithery 1-click), [`glama.json`](./glama.json) + non-root [`Dockerfile`](./Dockerfile) (Glama Inspection), [`SECURITY.md`](./SECURITY.md), [`mcp.json`](./mcp.json), and [`.well-known/mcp.json`](./.well-known/mcp.json).
 
 **Quick Links:**
+- **Public Remote MCP Endpoint (Zero Auth):** `https://kestreldata.pages.dev/api/mcp` ([Remote Setup Guide](https://kestreldata.pages.dev/tools/mcp-server/))
+- **Public Remote MCP Endpoint (Zero Install, Zero Auth, Streamable HTTP):** `https://kestreldata.pages.dev/api/mcp`
 - **Glama MCP Listing & Inspector:** [https://glama.ai/mcp/servers/kestreldatadev-lgtm/kestrel-data-mcp](https://glama.ai/mcp/servers/kestreldatadev-lgtm/kestrel-data-mcp) (browse tools, inspect quality score, and test online via Glama MCP Inspector)
 - **Apify Store (5 Live Pay-Per-Event Actors):** [https://apify.com/kestreldata_dev](https://apify.com/kestreldata_dev)
 - **Developer Docs & Free Edge APIs:** [https://kestreldata.pages.dev](https://kestreldata.pages.dev)
@@ -60,7 +63,22 @@ Every architectural claim behind `kestrel-data-mcp` is published with reproducib
 
 ## 1-Click Setup for Every MCP Client
 
-All configs below work immediately with **no API key** (zero-config free mode) or at full Pay-Per-Event scale when `APIFY_TOKEN` is supplied.
+Connect directly to the **hosted Remote MCP endpoint** (`https://kestreldata.pages.dev/api/mcp`, Streamable HTTP, zero auth) or run locally via `npx` (works with **no API key** in free mode or at full Pay-Per-Event scale when `APIFY_TOKEN` is supplied).
+
+### 0. Zero-Install Remote MCP (Streamable HTTP)
+
+Use in Claude Connectors, Cursor, Windsurf, VS Code, or any MCP `2025-03-26` / `2024-11-05` HTTP client:
+
+```json
+{
+  "mcpServers": {
+    "kestrel-data-remote": {
+      "type": "http",
+      "url": "https://kestreldata.pages.dev/api/mcp"
+    }
+  }
+}
+```
 
 ### 1. Claude Desktop
 

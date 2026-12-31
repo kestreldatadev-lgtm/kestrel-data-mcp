@@ -1,7 +1,7 @@
 {
   "name": "kestrel-data-mcp",
   "mcpName": "io.github.kestreldatadev-lgtm/kestrel-data-mcp",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Zero-dependency Model Context Protocol (MCP) server and CLI for Kestrel Data's Apify Pay-Per-Event Actors and free Edge APIs (YouTube transcripts, Google News RSS signals, 6-board remote jobs, App Store/Play reviews, ATS jobs, website SEO/AI audits, SEC Form D funding).",
   "type": "module",
   "main": "./src/index.js",
@@ -20,6 +20,8 @@
     "smithery.yaml",
     "glama.json",
     "mcp.json",
+    "Dockerfile",
+    "SECURITY.md",
     "README.md",
     "LICENSE"
   ],

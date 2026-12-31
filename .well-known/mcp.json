@@ -2,13 +2,18 @@
   "schemaVersion": "1.0",
   "name": "kestrel-data-mcp",
   "registryName": "io.github.kestreldatadev-lgtm/kestrel-data-mcp",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "provider": {
     "name": "Kestrel Data",
     "homepage": "https://kestreldata.pages.dev",
     "apifyStore": "https://apify.com/kestreldata_dev",
     "repository": "https://github.com/kestreldatadev-lgtm/kestrel-data-mcp",
     "contact": "kestreldata.dev@gmail.com"
+  },
+  "remote": {
+    "transport": "streamable-http",
+    "endpoint": "https://kestreldata.pages.dev/api/mcp",
+    "auth": "none"
   },
   "transport": {
     "type": "stdio",
@@ -33,7 +38,7 @@
   "tools": [
     {
       "name": "get_youtube_transcript",
-      "title": "YouTube Transcript Scraper · Captions, Chapters & SRT",
+      "title": "YouTube Transcript Scraper \u00b7 Captions, Chapters & SRT",
       "actor": "kestreldata_dev/youtube-transcript-intelligence",
       "apifyUrl": "https://apify.com/kestreldata_dev/youtube-transcript-intelligence",
       "docsUrl": "https://kestreldata.pages.dev/tools/youtube-transcript-api/",
@@ -41,7 +46,7 @@
     },
     {
       "name": "search_google_news",
-      "title": "Google News Scraper · Live Headlines & Market Signals",
+      "title": "Google News Scraper \u00b7 Live Headlines & Market Signals",
       "actor": "kestreldata_dev/google-news-intelligence",
       "apifyUrl": "https://apify.com/kestreldata_dev/google-news-intelligence",
       "docsUrl": "https://kestreldata.pages.dev/tools/google-news-scraper/",
@@ -49,7 +54,7 @@
     },
     {
       "name": "search_remote_jobs",
-      "title": "Remote Jobs Scraper · 6 Boards + USD Salary Data",
+      "title": "Remote Jobs Scraper \u00b7 6 Boards + USD Salary Data",
       "actor": "kestreldata_dev/remote-jobs-intelligence",
       "apifyUrl": "https://apify.com/kestreldata_dev/remote-jobs-intelligence",
       "docsUrl": "https://kestreldata.pages.dev/tools/remote-jobs-api/",
@@ -57,7 +62,7 @@
     },
     {
       "name": "analyze_app_reviews",
-      "title": "App Store & Google Play Reviews Scraper · Pain Analytics",
+      "title": "App Store & Google Play Reviews Scraper \u00b7 Pain Analytics",
       "actor": "kestreldata_dev/app-store-review-intelligence",
       "apifyUrl": "https://apify.com/kestreldata_dev/app-store-review-intelligence",
       "docsUrl": "https://kestreldata.pages.dev/tools/app-store-reviews-api/",
@@ -65,7 +70,7 @@
     },
     {
       "name": "search_ats_jobs",
-      "title": "Greenhouse, Lever & Ashby Jobs Scraper · ATS Salaries",
+      "title": "Greenhouse, Lever & Ashby Jobs Scraper \u00b7 ATS Salaries",
       "actor": "kestreldata_dev/ats-jobs-intelligence",
       "apifyUrl": "https://apify.com/kestreldata_dev/ats-jobs-intelligence",
       "docsUrl": "https://kestreldata.pages.dev/tools/ats-jobs-scraper/",
@@ -85,5 +90,6 @@
       "docsUrl": "https://kestreldata.pages.dev/",
       "pricing": "Free Edge API ($0.00)"
     }
-  ]
+  ],
+  "remoteEndpoint": "https://kestreldata.pages.dev/api/mcp"
 }
