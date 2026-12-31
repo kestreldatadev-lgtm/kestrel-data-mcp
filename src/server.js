@@ -8,7 +8,7 @@ import { TOOL_BY_NAME, TOOLS } from './tools.js';
 
 export const SERVER_INFO = {
   name: 'kestrel-data-mcp',
-  version: '1.2.0',
+  version: '1.3.0',
 };
 
 export const SUPPORTED_PROTOCOL_VERSION = '2025-03-26';
