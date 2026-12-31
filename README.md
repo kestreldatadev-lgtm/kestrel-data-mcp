@@ -6,6 +6,7 @@
 [![MCP Compatible](https://img.shields.io/badge/MCP-Compatible-6366f1.svg)](./server.json)
 [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Kestrel%20Data&connectorUrl=https%3A%2F%2Fkestreldata.pages.dev%2Fapi%2Fmcp)
 [![Glama MCP Server](https://glama.ai/mcp/servers/kestreldatadev-lgtm/kestrel-data-mcp/badges/score.svg)](https://glama.ai/mcp/servers/kestreldatadev-lgtm/kestrel-data-mcp)
+[![mcptry Score: 95/100](https://img.shields.io/badge/mcptry-95%2F100_%C2%B7_30ms_%C2%B7_Security_A-10b981.svg)](https://mcptry.com/servers/io.github.kestreldatadev-lgtm/kestrel-data-mcp)
 [![Apify Store: 5 Live Actors](https://img.shields.io/badge/Apify_Store-5_Live_Actors-ff9012.svg)](https://apify.com/kestreldata_dev)
 [![Live Docs & Edge APIs](https://img.shields.io/badge/Docs-kestreldata.pages.dev-111827.svg)](https://kestreldata.pages.dev)
 
@@ -50,6 +51,7 @@ Give your AI agent live, structured access to **YouTube transcripts, real-time G
 
 Every architectural claim behind `kestrel-data-mcp` is published with reproducible cost math and live crawl datasets:
 
+- **[Replacing $300/mo B2B Funding & Hiring Feeds with Zero-Auth SEC Form D + ATS MCP](https://kestreldata.pages.dev/research/sec-form-d-ats-salary-mcp-benchmark/):** Live Dec 31 dataset covering `$222.8M` across 22 operating SEC Form D filings (`26.7%` pooled-fund noise filtered) and 202 Greenhouse/Ashby AI roles (`$317K` median midpoint) vs. `$227-$418/mo` seat-locked SaaS.
 - **[5 Open-Source AI & MCP Repos That Hit 114K Stars in 28 Days ($1,800+/yr SaaS Savings)](https://kestreldata.pages.dev/research/open-source-ai-mcp-breakout-2027/):** Live Dec 30 GitHub API benchmark (`freefall`, `sculta`, `opensky`, `alma`, `blood-browser`) with exact Railway + ElevenLabs + MCP self-hosting math.
 - **[YouTube Transcript RAG Pipelines in 2026 ($0.50/1K vs. $90 Whisper API)](https://kestreldata.pages.dev/research/youtube-transcript-rag-benchmark/):** Exact 1,000-video (250 audio hours) extraction and token cost comparison plus copy-paste Python/MCP ingestion (`examples/youtube-rag-pipeline.js`).
 - **[MCP + Pay-Per-Event Scrapers vs. Raw Long-Context Prompts ($300 vs. $7.20/1K)](https://kestreldata.pages.dev/research/mcp-vs-custom-scrapers-cost-math/):** Why stuffing raw web HTML into a 100K-token window burns 97.6% more spend than structured MCP tools.
