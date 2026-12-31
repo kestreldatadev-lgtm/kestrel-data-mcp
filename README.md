@@ -4,6 +4,7 @@
 [![Node.js >= 18](https://img.shields.io/badge/Node-%3E%3D18-339933.svg)](https://nodejs.org)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-0ea5e9.svg)](./package.json)
 [![MCP Compatible](https://img.shields.io/badge/MCP-Compatible-6366f1.svg)](./server.json)
+[![Glama MCP Server](https://glama.ai/mcp/servers/kestreldatadev-lgtm/kestrel-data-mcp/badges/score.svg)](https://glama.ai/mcp/servers/kestreldatadev-lgtm/kestrel-data-mcp)
 [![Apify Store: 5 Live Actors](https://img.shields.io/badge/Apify_Store-5_Live_Actors-ff9012.svg)](https://apify.com/kestreldata_dev)
 [![Live Docs & Edge APIs](https://img.shields.io/badge/Docs-kestreldata.pages.dev-111827.svg)](https://kestreldata.pages.dev)
 
@@ -18,6 +19,7 @@ Give your AI agent live, structured access to **YouTube transcripts, real-time G
 - **Registry & Directory Ready**: Ships with official [`server.json`](./server.json) (MCP Registry), [`smithery.yaml`](./smithery.yaml) (Smithery 1-click), [`glama.json`](./glama.json) (Glama), [`mcp.json`](./mcp.json), and [`.well-known/mcp.json`](./.well-known/mcp.json).
 
 **Quick Links:**
+- **Glama MCP Listing & Inspector:** [https://glama.ai/mcp/servers/kestreldatadev-lgtm/kestrel-data-mcp](https://glama.ai/mcp/servers/kestreldatadev-lgtm/kestrel-data-mcp) (browse tools, inspect quality score, and test online via Glama MCP Inspector)
 - **Apify Store (5 Live Pay-Per-Event Actors):** [https://apify.com/kestreldata_dev](https://apify.com/kestreldata_dev)
 - **Developer Docs & Free Edge APIs:** [https://kestreldata.pages.dev](https://kestreldata.pages.dev)
 - **LLM Index (`llms.txt`):** [https://kestreldata.pages.dev/llms.txt](https://kestreldata.pages.dev/llms.txt)
