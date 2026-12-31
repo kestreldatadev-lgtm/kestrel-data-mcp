@@ -7,6 +7,8 @@
 [![Glama MCP Server](https://glama.ai/mcp/servers/kestreldatadev-lgtm/kestrel-data-mcp/badges/score.svg)](https://glama.ai/mcp/servers/kestreldatadev-lgtm/kestrel-data-mcp)
 [![Apify Store: 5 Live Actors](https://img.shields.io/badge/Apify_Store-5_Live_Actors-ff9012.svg)](https://apify.com/kestreldata_dev)
 [![Live Docs & Edge APIs](https://img.shields.io/badge/Docs-kestreldata.pages.dev-111827.svg)](https://kestreldata.pages.dev)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kestreldatadev-lgtm-kestrel-data-mcp-27868701/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kestreldatadev-lgtm-kestrel-data-mcp-27868701)
+
 
 Zero-dependency Model Context Protocol (MCP) server and CLI built by **[Kestrel Data](https://kestreldata.pages.dev)** for **Claude Desktop, Cursor, Windsurf, Claude Code, VS Code Copilot, Antigravity**, and any MCP-compatible AI agent.
 
