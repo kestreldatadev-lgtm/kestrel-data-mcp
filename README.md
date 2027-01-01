@@ -25,6 +25,7 @@ Give your AI agent live, structured access to **YouTube transcripts, real-time G
 - **Public Remote MCP Endpoint (Zero Install, Zero Auth, Streamable HTTP):** `https://kestreldata.pages.dev/api/mcp` ([1-Click Add to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Kestrel%20Data&connectorUrl=https%3A%2F%2Fkestreldata.pages.dev%2Fapi%2Fmcp) · [Setup & Live Tester](https://kestreldata.pages.dev/tools/mcp-server/))
 - **Glama MCP Listing & Inspector:** [https://glama.ai/mcp/servers/kestreldatadev-lgtm/kestrel-data-mcp](https://glama.ai/mcp/servers/kestreldatadev-lgtm/kestrel-data-mcp) (browse tools, inspect quality score, and test online via Glama MCP Inspector)
 - **Apify Store (5 Live Pay-Per-Event Actors):** [https://apify.com/kestreldata_dev](https://apify.com/kestreldata_dev)
+- **1-Click Always-On Railway Worker + 5 Ready-to-Import n8n Templates (MIT):** [kestrel-ai-briefing-worker](https://kestreldata.pages.dev/api/go?slug=starter-worker&src=github&v=mcp-readme) (deploys in 45s on [Railway with $20 Free Credit](https://kestreldata.pages.dev/api/go?slug=partner-railway&src=github&v=mcp-readme) + optional [ElevenLabs Flash MP3 Audio](https://kestreldata.pages.dev/api/go?slug=partner-elevenlabs&src=github&v=mcp-readme))
 - **Developer Docs & Free Edge APIs:** [https://kestreldata.pages.dev](https://kestreldata.pages.dev)
 - **LLM Index (`llms.txt`):** [https://kestreldata.pages.dev/llms.txt](https://kestreldata.pages.dev/llms.txt)
 - **Contact:** `kestreldata.dev@gmail.com`
@@ -47,11 +48,31 @@ Give your AI agent live, structured access to **YouTube transcripts, real-time G
 
 ---
 
+## Ready-to-Import n8n Workflow JSON Templates (5/5 Live Actors)
+
+Import any template straight into n8n (`Workflows -> Import from File`) or self-host the 1-click MIT worker repo ([`kestrel-ai-briefing-worker`](https://kestreldata.pages.dev/api/go?slug=starter-worker&src=github&v=mcp-readme)):
+
+| n8n Workflow JSON | Target Apify PPE Actor | Pricing / 1K |
+| :--- | :--- | :---: |
+| [n8n-youtube-transcript-rag.json](https://kestreldata.pages.dev/templates/n8n-youtube-transcript-rag.json) | `kestreldata_dev/youtube-transcript-intelligence` | `$0.50` (`$0` on missing captions) |
+| [n8n-app-store-1star-slack-alert.json](https://kestreldata.pages.dev/templates/n8n-app-store-1star-slack-alert.json) | `kestreldata_dev/app-store-review-intelligence` | `$0.25` (iOS + Android + 10 themes) |
+| [n8n-google-news-market-signals.json](https://kestreldata.pages.dev/templates/n8n-google-news-market-signals.json) | `kestreldata_dev/google-news-intelligence` | `$0.90` (0 CAPTCHAs + 8 signals) |
+| [n8n-remote-tech-jobs-usd-alert.json](https://kestreldata.pages.dev/templates/n8n-remote-tech-jobs-usd-alert.json) | `kestreldata_dev/remote-jobs-intelligence` | `$0.80` (6 boards + USD salaries) |
+| [n8n-ats-greenhouse-ashby-salary-monitor.json](https://kestreldata.pages.dev/templates/n8n-ats-greenhouse-ashby-salary-monitor.json) | `kestreldata_dev/ats-jobs-intelligence` | `$0.80` (5 official ATS JSON APIs) |
+
+---
+
 ## Empirical Engineering Benchmarks & Production Stack
 
 Every architectural claim behind `kestrel-data-mcp` is published with reproducible cost math and live crawl datasets:
 
-- **[Replacing $300/mo B2B Funding & Hiring Feeds with Zero-Auth SEC Form D + ATS MCP](https://kestreldata.pages.dev/research/sec-form-d-ats-salary-mcp-benchmark/):** Live Dec 31 dataset covering `$222.8M` across 22 operating SEC Form D filings (`26.7%` pooled-fund noise filtered) and 202 Greenhouse/Ashby AI roles (`$317K` median midpoint) vs. `$227-$418/mo` seat-locked SaaS.
+- **[5 Official ATS JSON APIs Benchmarked (2,791 Jobs, 38.08 MB Raw -> -92.8% Bloat)](https://kestreldata.pages.dev/research/ats-json-api-payload-bloat-salary-benchmark/):** Live Jan 1 benchmark across Greenhouse, Ashby, Lever, SmartRecruiters, and Workable (`13.97 KB/job` raw -> `1.00 KB/job` compact, `$232.5K` median USD salary).
+- **[4.41 Hours of AI Lectures Indexed in 13.4s (-65.2% JSON Bloat, 636x Cheaper Than Whisper)](https://kestreldata.pages.dev/research/youtube-lecture-transcript-compression-benchmark/):** Live Apify Cloud extraction of `49,096` words across Karpathy and 3Blue1Brown talks (`$0.0025` PPE vs. `$1.59` Whisper).
+- **[Why Serverless Edge MCP Tools Silently Return Empty Arrays (146ms-8.7s Benchmark)](https://kestreldata.pages.dev/research/cloudflare-edge-mcp-silent-empty-array-fallbacks/):** Production Cloudflare Workers 4-tier Apple review and 3-tier RSS failover telemetry.
+- **[472 Live Google News Articles in 460ms (202 Domains, Zero CAPTCHAs)](https://kestreldata.pages.dev/research/google-news-rss-market-signals-audit/):** Replacing `$449/mo` News APIs with zero-CAPTCHA RSS and deterministic market signals.
+- **[App Store Rating Inflation Audit (300 Live iOS Reviews, 4.68 vs 3.20 Star Gap)](https://kestreldata.pages.dev/research/app-store-rating-inflation-audit/):** Why 4.7-star badges hide 46%-64% 1-star regression waves (`$0.25/1K` API).
+- **[6-Board Remote Tech Jobs Audit (284 Roles, 1.0% Overlap, $140K Median)](https://kestreldata.pages.dev/research/remote-tech-jobs-6-board-salary-audit/):** Why single-board scrapers miss 65%+ of remote tech roles.
+- **[Replacing $300/mo B2B Funding & Hiring Feeds with Zero-Auth SEC Form D + ATS MCP](https://kestreldata.pages.dev/research/sec-form-d-ats-salary-mcp-benchmark/):** Live dataset covering `$222.8M` across 22 operating SEC Form D filings and 202 Greenhouse/Ashby AI roles (`$317K` median midpoint).
 - **[5 Open-Source AI & MCP Repos That Hit 114K Stars in 28 Days ($1,800+/yr SaaS Savings)](https://kestreldata.pages.dev/research/open-source-ai-mcp-breakout-2027/):** Live Dec 30 GitHub API benchmark (`freefall`, `sculta`, `opensky`, `alma`, `blood-browser`) with exact Railway + ElevenLabs + MCP self-hosting math.
 - **[YouTube Transcript RAG Pipelines in 2026 ($0.50/1K vs. $90 Whisper API)](https://kestreldata.pages.dev/research/youtube-transcript-rag-benchmark/):** Exact 1,000-video (250 audio hours) extraction and token cost comparison plus copy-paste Python/MCP ingestion (`examples/youtube-rag-pipeline.js`).
 - **[MCP + Pay-Per-Event Scrapers vs. Raw Long-Context Prompts ($300 vs. $7.20/1K)](https://kestreldata.pages.dev/research/mcp-vs-custom-scrapers-cost-math/):** Why stuffing raw web HTML into a 100K-token window burns 97.6% more spend than structured MCP tools.

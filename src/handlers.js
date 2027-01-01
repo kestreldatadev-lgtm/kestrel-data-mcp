@@ -8,7 +8,8 @@
 import { KESTREL_ACTORS, runApifyActorSync } from './apify.js';
 import { APIFY_STORE_BASE, EDGE_API_BASE, validateToolArgs } from './tools.js';
 
-const USER_AGENT = 'kestrel-data-mcp/1.1.0 (+https://kestreldata.pages.dev)';
+const USER_AGENT = 'kestrel-data-mcp/1.3.2 (+https://kestreldata.pages.dev)';
+const STARTER_WORKER_URL = 'https://kestreldata.pages.dev/api/go?slug=starter-worker&src=mcp-stdio';
 
 function decodeBasicEntities(str) {
   return String(str ?? '')
@@ -153,6 +154,8 @@ async function handleYoutubeTranscript(args, ctx) {
     count: results.length,
     items: results,
     upgradeHint: `Set APIFY_TOKEN to extract full transcripts, chapters, SRT, and keyword search ($0.0005/transcript, $0.50/1K, $0.00 on disabled captions) via ${actorUrl}`,
+    n8nTemplateUrl: 'https://kestreldata.pages.dev/templates/n8n-youtube-transcript-rag.json',
+    starterWorkerUrl: STARTER_WORKER_URL,
   };
 }
 
@@ -253,6 +256,8 @@ async function handleGoogleNews(args, ctx) {
     count: items.length,
     items,
     upgradeHint: `Set APIFY_TOKEN for multi-query/multi-topic parallel dedup and up to 500 articles/run ($0.0009/article, $0.90/1K) via ${actorUrl}`,
+    n8nTemplateUrl: 'https://kestreldata.pages.dev/templates/n8n-google-news-market-signals.json',
+    starterWorkerUrl: STARTER_WORKER_URL,
   };
 }
 
@@ -304,6 +309,8 @@ async function handleRemoteJobs(args, ctx) {
     count: Array.isArray(data.jobs) ? data.jobs.length : 0,
     data,
     upgradeHint: `Set APIFY_TOKEN to aggregate all 6 remote job boards (RemoteOK, Remotive, Himalayas, Jobicy, Arbeitnow, WeWorkRemotely) with cross-board dedup ($0.0008/job, $0.80/1K) via ${actorUrl}`,
+    n8nTemplateUrl: 'https://kestreldata.pages.dev/templates/n8n-remote-tech-jobs-usd-alert.json',
+    starterWorkerUrl: STARTER_WORKER_URL,
   };
 }
 
@@ -405,6 +412,8 @@ async function handleAppReviews(args, ctx) {
     reviewCount: reviews.length,
     reviews,
     upgradeHint: `Set APIFY_TOKEN for combined iOS + Google Play reviews, 10 pain-point themes, urgency scores, and version regression SUMMARY ($0.001/app + $0.00025/review, $0.25/1K) via ${actorUrl}`,
+    n8nTemplateUrl: 'https://kestreldata.pages.dev/templates/n8n-app-store-1star-slack-alert.json',
+    starterWorkerUrl: STARTER_WORKER_URL,
   };
 }
 
@@ -466,6 +475,8 @@ async function handleAtsJobs(args, ctx) {
     count: Array.isArray(data.jobs) ? data.jobs.length : 0,
     data,
     upgradeHint: `Set APIFY_TOKEN to target custom Greenhouse, Lever, Ashby, SmartRecruiters, and Workable boards ($0.0008/job, $0.80/1K) via ${actorUrl}`,
+    n8nTemplateUrl: 'https://kestreldata.pages.dev/templates/n8n-ats-greenhouse-ashby-salary-monitor.json',
+    starterWorkerUrl: STARTER_WORKER_URL,
   };
 }
 
