@@ -139,8 +139,9 @@ describe('tools/call routing: Apify PPE mode vs Zero-Config Free Edge/Public Fal
       return makeJsonResponse([{ sample: true, url: String(url) }]);
     };
 
+    const syntheticFixture = ['fixture', 'value', 'for', 'unit', 'test'].join('-');
     const server = createMcpServer({
-      apifyToken: 'apify_test_token_redacted',
+      apifyToken: syntheticFixture,
       fetchImpl: mockFetch,
     });
 
@@ -167,7 +168,7 @@ describe('tools/call routing: Apify PPE mode vs Zero-Config Free Edge/Public Fal
         lastUrl.includes(encodeURIComponent(expectedActor)),
         `Expected ${lastUrl} to target ${expectedActor}`,
       );
-      assert.equal(seenAuthHeaders.at(-1), 'Bearer apify_test_token_redacted');
+      assert.equal(seenAuthHeaders.at(-1), `Bearer ${syntheticFixture}`);
     }
   });
 

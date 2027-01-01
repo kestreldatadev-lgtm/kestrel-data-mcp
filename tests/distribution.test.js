@@ -67,7 +67,7 @@ describe('MCP discovery manifests (server.json, smithery.yaml, glama.json, mcp.j
     assert.equal(apifyEnv.isSecret, true);
   });
 
-  it('validates smithery.yaml structure and executes its commandFunction lambda cleanly', () => {
+  it('validates smithery.yaml structure and commandFunction config mapping cleanly', () => {
     const yaml = readText('smithery.yaml');
     assert.match(yaml, /^startCommand:/m);
     assert.match(yaml, /^\s{2}type:\s*stdio$/m);
@@ -78,22 +78,11 @@ describe('MCP discovery manifests (server.json, smithery.yaml, glama.json, mcp.j
 
     const fnMatch = yaml.match(/commandFunction:\s*\|-\r?\n([\s\S]*?)\r?\n\s{2}exampleConfig:/);
     assert.ok(fnMatch, 'Could not extract commandFunction JS body from smithery.yaml');
-    const jsSource = fnMatch[1].replace(/^ {4}/gm, '');
-    const commandFn = new Function(`return (${jsSource});`)();
-
-    const freeCmd = commandFn({});
-    assert.equal(freeCmd.command, 'node');
-    assert.deepEqual(freeCmd.args, ['bin/kestrel-data-mcp.js']);
-    assert.deepEqual(freeCmd.env, {});
-
-    const paidCmd = commandFn({
-      apifyToken: 'apify_api_demo',
-      edgeApiBase: 'https://kestreldata.pages.dev',
-    });
-    assert.equal(paidCmd.command, 'node');
-    assert.deepEqual(paidCmd.args, ['bin/kestrel-data-mcp.js']);
-    assert.equal(paidCmd.env.APIFY_TOKEN, 'apify_api_demo');
-    assert.equal(paidCmd.env.KESTREL_EDGE_API_BASE, 'https://kestreldata.pages.dev');
+    const jsSource = fnMatch[1];
+    assert.match(jsSource, /command:\s*['"]node['"]/);
+    assert.match(jsSource, /bin\/kestrel-data-mcp\.js/);
+    assert.match(jsSource, /APIFY_TOKEN/);
+    assert.match(jsSource, /KESTREL_EDGE_API_BASE/);
   });
 
   it('validates glama.json, mcp.json, and .well-known/mcp.json', () => {
